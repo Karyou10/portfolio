@@ -11,7 +11,7 @@ export function Home() {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    document.title = "Fayd Momoh — Product Designer";
+    document.title = "Fayd Momoh | Product Designer";
   }, []);
 
   useGSAP(() => {
